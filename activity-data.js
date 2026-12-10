@@ -977,5 +977,23 @@ const activityData = [
         "place": "Youtube",
         "memo": "準備中！！ 【参加型】#れんげにこみ　で　R.E.P.O！！ ",
         "url": "https://x.com/RyuzenNikomi/status/2118692607706742984"
+    },
+    {
+        "date": "2026/11/26",
+        "place": "withny",
+        "memo": "上忍限定配信アーカイブ♡久々でイキまくり♡中出しおねだりして潮吹き♡」",
+        "url": "https://x.com/RyuzenNikomi/status/2126017752892882952"
+    },
+    {
+        "date": "2026/11/28",
+        "place": "withny",
+        "memo": "笑いすぎてほっぺ痛いでござる 【猥談】金曜日のコンプラナシ酒場【狐月れんげ】<br><br><span style=\"font-size: 0.95em; color: #555;\">🍑🍼れんげ殿のXはこちら：<a href=\"https://x.com/renge_kitutuki\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: #d05b8d; font-weight: bold; text-decoration: underline; text-decoration-style: dashed; text-underline-offset: 4px;\">@renge_kitutuki</a></span>",
+        "url": "https://x.com/RyuzenNikomi/status/2126340010551198108"
+    },
+    {
+        "date": "2026/12/04",
+        "place": "Youtube",
+        "memo": "22:00~YouTube ⛰⛰⛰⛰⛰⛰⛰ 【PEAK】協力すれば余裕で登頂できる説【#れんげにこみ】 ⛰⛰⛰⛰⛰⛰⛰⛰ ",
+        "url": "https://x.com/RyuzenNikomi/status/2128819670853812640"
     }
 ];
