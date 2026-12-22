@@ -995,5 +995,35 @@ const activityData = [
         "place": "Youtube",
         "memo": "22:00~YouTube ⛰⛰⛰⛰⛰⛰⛰ 【PEAK】協力すれば余裕で登頂できる説【#れんげにこみ】 ⛰⛰⛰⛰⛰⛰⛰⛰ ",
         "url": "https://x.com/RyuzenNikomi/status/2128819670853812640"
+    },
+    {
+        "date": "2026/12/10",
+        "place": "ツイキャス",
+        "memo": "作業でござる",
+        "url": "https://x.com/RyuzenNikomi/status/2130993870431539252"
+    },
+    {
+        "date": "2026/12/16",
+        "place": "withny",
+        "memo": "忍限定でえっち配信♡耳舐めしながら囁きすきすき♡いちゃいちゃえっちで大量潮吹き♡",
+        "url": "https://x.com/RyuzenNikomi/status/2132873430341214573"
+    },
+    {
+        "date": "2026/12/16",
+        "place": "ツイキャス",
+        "memo": "にばわ ",
+        "url": "https://x.com/RyuzenNikomi/status/2133191830443569185"
+    },
+    {
+        "date": "2026/12/17",
+        "place": "Youtube",
+        "memo": "【ウィーウィッシュア】 年末年始予定決定会議 【ハッピーヌーヤー！】 きめるぞ",
+        "url": "https://x.com/RyuzenNikomi/status/2133529340273180724"
+    },
+    {
+        "date": "2026/12/21",
+        "place": "withny",
+        "memo": "えっちな音が出ます❤️ 今日のポルチオ開発配信♡のサンプルでござる♡ . 中出ししてくださいっ♡おおぉっ…♡ お腹つぶされてイッちゃうぅ♡♡♡♡ 続き👇 ポルチオ開発配信♡したら気持ち良すぎて何度も連続絶頂♡気持ちいの止まらないぃ♡ ",
+        "url": "https://x.com/RyuzenNikomi/status/2135049975373635886"
     }
 ];

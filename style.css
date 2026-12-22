@@ -541,13 +541,43 @@ h1, h2, h3, h4, .tab-btn, .site-title, .modal-title {
 .next-schedule-list {
     list-style: none;
     padding: 0;
-    margin: 0 0 10px;
+    margin: 14px auto 6px;
+    max-width: 640px;
+    text-align: left;
 }
 
 .next-schedule-list li {
     color: #00345f;
     font-weight: 800;
     line-height: 1.7;
+    padding: 6px 10px;
+    border-bottom: 1px dashed rgba(0, 140, 210, 0.22);
+}
+
+.next-schedule-list li:last-child {
+    border-bottom: none;
+}
+
+.schedule-date-tag {
+    display: inline-block;
+    min-width: 90px;
+    margin-right: 6px;
+    color: #006cae;
+    font-weight: 900;
+}
+
+.next-schedule-image-wrap {
+    margin: 12px auto 6px;
+    max-width: 640px;
+}
+
+.next-schedule-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 14px;
+    border: 2px solid rgba(255, 255, 255, 0.95);
+    box-shadow: 0 8px 20px rgba(0, 94, 160, 0.14);
 }
 
 .next-schedule-empty {
