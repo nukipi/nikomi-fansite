@@ -1055,5 +1055,23 @@ const activityData = [
         "place": "Youtube",
         "memo": "22:00~YouTube 🍻🍻🍻🍻🍻🍻🍻🍻🍻 【大　忘　年　会】 今年の記憶は酒で消す！ 【#れんげにこみ】 🍻🍻🍻🍻🍻🍻🍻🍻🍻 ",
         "url": "https://x.com/RyuzenNikomi/status/2136437352973451716"
+    },
+    {
+        "date": "2026/12/31",
+        "place": "ツイキャス",
+        "memo": "BIG MISOKA ",
+        "url": "https://x.com/RyuzenNikomi/status/2138596738646917424"
+    },
+    {
+        "date": "2026/12/31",
+        "place": "ツイキャス",
+        "memo": "はいしんじゅんび ",
+        "url": "https://x.com/RyuzenNikomi/status/2138615496539029933"
+    },
+    {
+        "date": "2026/12/31",
+        "place": "withny",
+        "memo": " 年越シコシコ♡ 108シコシコで煩悩を射精しきろう♡  本年も誠にお世話になりました。",
+        "url": "https://x.com/RyuzenNikomi/status/2138627561299276052"
     }
 ];
