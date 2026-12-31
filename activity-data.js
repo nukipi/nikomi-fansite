@@ -1025,5 +1025,35 @@ const activityData = [
         "place": "withny",
         "memo": "えっちな音が出ます❤️ 今日のポルチオ開発配信♡のサンプルでござる♡ . 中出ししてくださいっ♡おおぉっ…♡ お腹つぶされてイッちゃうぅ♡♡♡♡ 続き👇 ポルチオ開発配信♡したら気持ち良すぎて何度も連続絶頂♡気持ちいの止まらないぃ♡ ",
         "url": "https://x.com/RyuzenNikomi/status/2135049975373635886"
+    },
+    {
+        "date": "2026/12/24",
+        "place": "ツイキャス",
+        "memo": "メリクリ❤️ ",
+        "url": "https://x.com/RyuzenNikomi/status/2135976567352533048"
+    },
+    {
+        "date": "2026/12/24",
+        "place": "ツイキャス",
+        "memo": "性の6時間と聞いてやってきたぞい🎅🏻 ",
+        "url": "https://x.com/RyuzenNikomi/status/2136067487389434340"
+    },
+    {
+        "date": "2026/12/24",
+        "place": "withny",
+        "memo": "Ci-enに投稿しましたでござる！！ 「拙者がプレゼント♡クリスマスデートでいちゃあまえっち♡したら大量潮吹き♡」",
+        "url": "https://x.com/RyuzenNikomi/status/2136128348028014994"
+    },
+    {
+        "date": "2026/12/25",
+        "place": "ツイキャス",
+        "memo": "サンタさんが来た‼️",
+        "url": "https://x.com/RyuzenNikomi/status/2136380636311192045"
+    },
+    {
+        "date": "2026/12/26",
+        "place": "Youtube",
+        "memo": "22:00~YouTube 🍻🍻🍻🍻🍻🍻🍻🍻🍻 【大　忘　年　会】 今年の記憶は酒で消す！ 【#れんげにこみ】 🍻🍻🍻🍻🍻🍻🍻🍻🍻 ",
+        "url": "https://x.com/RyuzenNikomi/status/2136437352973451716"
     }
 ];
